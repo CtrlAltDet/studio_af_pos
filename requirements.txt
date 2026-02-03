@@ -1,0 +1,12 @@
+# Studio AF: Root Access - POS System Requirements
+# No external dependencies required - uses Python standard library only!
+
+# Python 3.7 or higher required
+# Built-in modules used:
+# - json (data storage)
+# - os (file operations)
+# - sys (system operations)
+# - datetime (date/time handling)
+# - uuid (unique ID generation)
+# - typing (type hints)
+# - dataclasses (data models)

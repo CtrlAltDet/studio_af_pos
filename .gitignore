@@ -1,0 +1,33 @@
+# Studio AF: Root Access - POS System
+# Git ignore file
+
+# Data directory - contains sensitive business data
+data/
+
+# Backup files
+backup_*.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
